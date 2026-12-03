@@ -1,5 +1,7 @@
 # Ex.06 Book Front Cover Page Design
 ## Date:05-12-2026
+## Name:Tejaswini T
+## Reg: 26000807
 
 ## AIM:
 To design a book front cover page using HTML and CSS.
